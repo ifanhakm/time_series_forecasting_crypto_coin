@@ -1,5 +1,7 @@
 # 📈 Multivariate Multi-Horizon Time Series Forecasting - Crypto Coin
 
+[Try Here](https://sugarcoat.kdandy.com/)
+
 This project implements an advanced Deep Learning approach to forecast 24-hour future trajectories of cryptocurrency prices (Bitcoin). Moving beyond standard sequence models, this project establishes a foundational **Sequence-to-Sequence (Seq2Seq)** architecture built from scratch, integrating custom neural network components and training mechanisms.
 
 ## 🎯 Project Objectives
